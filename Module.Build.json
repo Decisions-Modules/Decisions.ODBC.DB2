@@ -1,7 +1,7 @@
-{
+﻿{
 	"Resources": {
 		"NoComponents": true,
-		"CoreServicesDlls": ["./Decisions.ODBC.DB2/bin/Debug/net8.0/win-x64/Decisions.ODBC.DB2.dll"],
+		"CoreServicesDlls": ["./Decisions.ODBC.DB2/bin/Debug/net10.0/win-x64/Decisions.ODBC.DB2.dll"],
 		"ReferenceDlls": [],
 		"CliDlls": null,
 		"WebPages": null,
@@ -13,7 +13,7 @@
 		"MsSqlScript": null,
 		"CustomImages": []
 	},
-	"Version": "",
+	"Version": "10.0.0",
 	"ImagePath": "./image.png",
 	"Description": "This module installs the necessary components for creating ODBC integrations for IBM DB2 database instances."
 }
